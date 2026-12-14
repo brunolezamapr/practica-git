@@ -6,7 +6,12 @@ def sumar(a:float,b:float) -> float:
 def restar(a:float,b:float) -> float:
     return a - b
 
+def multiplicar(a:float,b:float) -> float:
+    return a * b
+
+
 if __name__ == "__main__":
     print("Suma 5 + 3 =", sumar(5, 3))
     print("Resta 5 - 3 =", restar(5, 3))
-    
+    print("Multiplicacion 5 * 3 = ",multiplicar(5,3))
+        
