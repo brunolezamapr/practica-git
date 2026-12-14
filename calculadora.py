@@ -11,7 +11,7 @@ def multiplicar(a:float,b:float) -> float:
 
 
 if __name__ == "__main__":
-    print("Suma 5 + 3 =", sumar(5, 3))
+    print("Resultado suma 5 + 3 =", sumar(5, 3))
     print("Resta 5 - 3 =", restar(5, 3))
     print("Multiplicacion 5 * 3 = ",multiplicar(5,3))
         
