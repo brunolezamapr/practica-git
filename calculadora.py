@@ -15,7 +15,8 @@ def dividir(a:float,b:float) -> float:
         raise ValueError("No se puede dividir entre cero")
     return a / b
 
-
+def modulo_experimental(a:float,b:float) -> float:
+    return a % b
 
 if __name__ == "__main__":
     print("Resultado suma 5 + 3 =", sumar(5, 3))
